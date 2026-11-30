@@ -5480,9 +5480,6 @@ https://jmp2.uk/stvp-KRBD2400001XD
 #EXTINF:-1 tvg-id="KRBD1400001ED" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD1400001ED_20260422T014054SQUARE.png" group-title="뉴스" tvg-chno="502",연합뉴스TV
 https://jmp2.uk/stvp-KRBD1400001ED
 
-#EXTINF:-1 tvg-id="KR5100001TH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR5100001TH_20260901T053911SQUARE.png" group-title="뉴스" tvg-chno="530",KBS 뉴스24
-https://jmp2.uk/stvp-KR5100001TH
-
 #EXTINF:-1 tvg-id="KR4500008DI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500008DI_20260901T053931SQUARE.png" group-title="뉴스" tvg-chno="531",SBS No.1 뉴스라이브
 https://jmp2.uk/stvp-KR4500008DI
 
@@ -5537,7 +5534,7 @@ https://jmp2.uk/stvp-KRBC3200018FU
 #EXTINF:-1 tvg-id="KRBB5000069BS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB5000069BS_20260422T012440SQUARE.png" group-title="예능" tvg-chno="541",MBC 무한도전
 https://jmp2.uk/stvp-KRBB5000069BS
 
-#EXTINF:-1 tvg-id="KRBB4200002MM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB4200002MM_20260422T013232SQUARE.png" group-title="예능" tvg-chno="542",SBS 런닝맨
+#EXTINF:-1 tvg-id="KRBB4200002MM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB4200002MM_20261130T011414SQUARE.png" group-title="예능" tvg-chno="542",SBS 런닝맨
 https://jmp2.uk/stvp-KRBB4200002MM
 
 #EXTINF:-1 tvg-id="KRBC3200032ZM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200032ZM_20260623T003301SQUARE.png" group-title="예능" tvg-chno="543",tvN 뿅뿅 지구오락실 전 시즌 모아보기
@@ -5828,7 +5825,7 @@ https://jmp2.uk/stvp-KRBC3200021ZA
 #EXTINF:-1 tvg-id="KRBC40000010R" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC40000010R_20261006T042815SQUARE.png" group-title="시사/교양" tvg-chno="515",EBS 극한 직업
 https://jmp2.uk/stvp-KRBC40000010R
 
-#EXTINF:-1 tvg-id="KRBB420000769" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB420000769_20260422T013756SQUARE.png" group-title="시사/교양" tvg-chno="681",SBS TV 동물농장
+#EXTINF:-1 tvg-id="KRBB420000769" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB420000769_20261130T011428SQUARE.png" group-title="시사/교양" tvg-chno="681",SBS TV 동물농장
 https://jmp2.uk/stvp-KRBB420000769
 
 #EXTINF:-1 tvg-id="KRBC3500017PO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3500017PO_20260422T013735SQUARE.png" group-title="시사/교양" tvg-chno="683",MBN 나는 자연인이다
