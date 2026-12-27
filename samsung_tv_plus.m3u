@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="ATBD3700001EH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD3700001EH_20261110T042655SQUARE.png" group-title="Entertainment" tvg-chno="4001",X-MAS Mix
 https://jmp2.uk/stvp-ATBD3700001EH
 
+#EXTINF:-1 tvg-id="AT44000073N" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT44000073N_20261215T040729SQUARE.png" group-title="Entertainment" tvg-chno="4062",Keeping Up With...
+https://jmp2.uk/stvp-AT44000073N
+
 #EXTINF:-1 tvg-id="AT1800008KG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1800008KG_20261110T042626SQUARE.png" group-title="Entertainment" tvg-chno="4063",Bares für Rares
 https://jmp2.uk/stvp-AT1800008KG
 
@@ -1370,6 +1373,9 @@ https://jmp2.uk/stvp-CH500003EH
 #EXTINF:-1 tvg-id="CH40000020D" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH40000020D_20251202T002454SQUARE.png" group-title="Entertainment" tvg-chno="4043",RMC Life
 https://jmp2.uk/stvp-CH40000020D
 
+#EXTINF:-1 tvg-id="CH4400007MY" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4400007MY_20261215T040810SQUARE.png" group-title="Entertainment" tvg-chno="4062",Keeping Up With...
+https://jmp2.uk/stvp-CH4400007MY
+
 #EXTINF:-1 tvg-id="CH180000916" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH180000916_20261110T042824SQUARE.png" group-title="Entertainment" tvg-chno="4063",Bares für Rares
 https://jmp2.uk/stvp-CH180000916
 
@@ -2425,6 +2431,9 @@ https://jmp2.uk/stvp-DEBD3700001YD
 
 #EXTINF:-1 tvg-id="DEBD30000014M" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD30000014M_20260707T050019SQUARE.png" group-title="Entertainment" tvg-chno="4005",Bares für Rares
 https://jmp2.uk/stvp-DEBD30000014M
+
+#EXTINF:-1 tvg-id="DE440000848" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE440000848_20261215T040907SQUARE.png" group-title="Entertainment" tvg-chno="4062",Keeping Up With...
+https://jmp2.uk/stvp-DE440000848
 
 #EXTINF:-1 tvg-id="DE4800003M6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4800003M6_20261026T041941SQUARE.png" group-title="Entertainment" tvg-chno="4069",Hochzeit auf den ersten Blick
 https://jmp2.uk/stvp-DE4800003M6
@@ -5569,9 +5578,6 @@ https://jmp2.uk/stvp-IT18000076Y
 
 #EXTINF:-1 tvg-id="IT2200001FW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2200001FW_20260609T044329SQUARE.png" group-title="Musica e Ambient" tvg-chno="4769",Fireplace Vibes
 https://jmp2.uk/stvp-IT2200001FW
-
-#EXTINF:-1 tvg-id="KR1300003KW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1300003KW_20260915T035354SQUARE.png" group-title="실시간" tvg-chno="504",Samsung Television Network
-https://jmp2.uk/stvp-KR1300003KW
 
 #EXTINF:-1 tvg-id="KR3700002JT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3700002JT_20260901T053954SQUARE.png" group-title="실시간" tvg-chno="532",TV조선
 https://jmp2.uk/stvp-KR3700002JT
